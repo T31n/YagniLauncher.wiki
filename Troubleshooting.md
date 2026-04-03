@@ -1,1 +1,0 @@
-Welcome to the troubleshooting wiki. This guide helps you find and fix common problems. Follow the steps below to get everything working again. 
