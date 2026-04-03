@@ -1,4 +1,4 @@
-# How to Fix “Widgets cannot be added on home screen” Error
+# How to fix widgets cannot be added on home screen error
 
 ## Problem
 When adding a widget, you may see this message:
