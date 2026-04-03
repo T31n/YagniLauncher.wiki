@@ -43,17 +43,12 @@ This will fail because:
 Widgets are placed starting from the **top-left corner (position 0,0)** of the grid.
 
 - Try dragging the widget to the **leftmost side**
-- Make sure there is enough **continuous empty space**
-
-Even if the grid is large enough, the widget will fail if:
-- The space is blocked
-- The empty cells are not aligned
+- You'll see a **white box** indicating that the position is valid to drop.
 
 ---
 
 ## Summary
 - The widget must fully fit within the grid
-- The space must be continuous and not blocked
 - Placement starts from the top-left, so position matters
 
-If it still fails, clear space or choose a smaller widget size.
+If it still fails, clear space or file an issue.
