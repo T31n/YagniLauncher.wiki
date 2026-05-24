@@ -1,7 +1,7 @@
 ## Problem
 When adding a widget, you may see this message:
 
-**“Layout was cancelled due to an invalid position or interruption.”**
+**“Please wait for the white box indicator”**
 
 This usually means the widget does not fit in the selected area of your home screen.
 
